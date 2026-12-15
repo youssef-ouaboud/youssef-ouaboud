@@ -42,6 +42,6 @@ Looking for opportunities to contribute to engineering projects involving embedd
 ## 📫 Contact
 
 - LinkedIn: [Youssef Ouaboud](https://www.linkedin.com/in/youssef-ouaboud-428b59282/)
-- GitHub: [@Youssefobd](https://github.com/Youssefobd)
+- GitHub: [@youssef-ouaboud](https://github.com/Youssefobd)
 
 ---
