@@ -45,3 +45,33 @@ Looking for opportunities to contribute to engineering projects involving embedd
 - GitHub: [@youssef-ouaboud](https://github.com/youssef-ouaboud)
 
 ---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- C / C++
+- Python
+- Rust
+
+**Embedded Systems & IoT**
+- MQTT
+- IoT Communication Protocols
+
+**Operating Systems**
+- Linux
+- Kali Linux
+- Bash / Shell
+
+**Networking**
+- TCP/IP
+
+**Development Tools**
+- Git & GitHub
+- Docker
+
+## 🎯 Areas of Interest
+- Embedded Linux
+- IoT Architecture
+- Network Security
+- Low-Level Programming
+- Containerization
